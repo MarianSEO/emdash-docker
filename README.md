@@ -90,6 +90,22 @@ Open http://localhost:4321 for the site and http://localhost:4321/_emdash/admin 
 - **Storage:** Local filesystem
 - **Framework:** Astro with `@astrojs/node`
 
+## Mise à jour d'EmDash
+
+Pour mettre à jour EmDash vers la dernière version :
+
+```bash
+docker run -it --rm -v "$(pwd)":/app -w /app node:22-alpine npm install emdash@latest
+docker compose up --build
+```
+
+Pour mettre à jour toutes les dépendances :
+
+```bash
+docker run -it --rm -v "$(pwd)":/app -w /app node:22-alpine npm update
+docker compose up --build
+```
+
 ## See Also
 
 - [EmDash documentation](https://github.com/emdash-cms/emdash/tree/main/docs)
