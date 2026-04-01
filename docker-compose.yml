@@ -1,0 +1,12 @@
+services:
+  emdash:
+    build: .
+    ports:
+      - "4321:4321"
+    volumes:
+      - emdash-data:/app/data
+      - emdash-uploads:/app/uploads
+
+volumes:
+  emdash-data:
+  emdash-uploads:
